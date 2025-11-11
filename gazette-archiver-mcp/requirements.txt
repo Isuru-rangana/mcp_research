@@ -1,0 +1,14 @@
+# FastMCP framework
+fastmcp>=0.3.0
+
+# Data validation
+pydantic>=2.0.0
+
+# YAML configuration support
+pyyaml>=6.0.0
+
+# Type hints support
+typing-extensions>=4.0.0
+
+# Auto-install gztarchiver from GitHub
+gztarchiver @ git+https://github.com/LDFLK/gztarchiver.git
